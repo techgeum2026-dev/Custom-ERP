@@ -1,0 +1,11 @@
+Django==6.0.3
+djangorestframework==3.17.1
+drf-spectacular==0.29.0
+python-decouple==3.8
+djangorestframework-simplejwt==5.5.1
+redis==7.4.0
+celery==5.6.3
+google-auth==2.49.1
+psycopg[binary]==3.3.3
+bcrypt==5.0.0
+requests==2.32.5
